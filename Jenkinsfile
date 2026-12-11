@@ -26,7 +26,7 @@ pipeline {
         stage('Compilation & Automated Testing') {
             steps {
                 echo 'Compiling class layers and verifying test logic stability...'
-                bat 'mvn clean package'
+                bat 'mvn clean verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar'
             }
 
             post {
