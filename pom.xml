@@ -10,8 +10,8 @@ xsi:schemaLocation="http://apache.org http://apache.org">
 
 <properties>
 
-<sonar.projectKey>second-assessment2</sonar.projectKey>
-<sonar.projectName>second-assessment2</sonar.projectName>
+<sonar.projectKey>second-assessment3</sonar.projectKey>
+<sonar.projectName>second-assessment3</sonar.projectName>
 <sonar.host.url>http://localhost:9000</sonar.host.url>
 
 <maven.compiler.source>17</maven.compiler.source>
@@ -36,6 +36,11 @@ xsi:schemaLocation="http://apache.org http://apache.org">
 
 <build>
 <plugins>
+<plugin>
+    <groupId>org.sonarsource.scanner.maven</groupId>
+    <artifactId>sonar-maven-plugin</artifactId>
+    <version>5.8.0.7211</version>
+</plugin>
 <plugin>
 <groupId>org.apache.maven.plugins</groupId>
 <artifactId>maven-surefire-plugin</artifactId>
