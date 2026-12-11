@@ -10,8 +10,8 @@ xsi:schemaLocation="http://apache.org http://apache.org">
 
 <properties>
 
-<sonar.projectKey>second-assessment</sonar.projectKey>
-<sonar.projectName>second-assessment</sonar.projectName>
+<sonar.projectKey>second-assessment2</sonar.projectKey>
+<sonar.projectName>second-assessment2</sonar.projectName>
 <sonar.host.url>http://localhost:9000</sonar.host.url>
 
 <maven.compiler.source>17</maven.compiler.source>
